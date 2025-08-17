@@ -2,9 +2,13 @@ import { Link, createFileRoute, useNavigate } from '@tanstack/react-router'
 import { useMutation } from '@tanstack/react-query'
 import { useEffect, useState } from 'react'
 import { toast } from 'react-toastify'
-import { useAuth } from '../hooks/auth' 
+import { useAuth } from '../hooks/auth'
 
-import {clearRememberEmail, getRememberEmail, setRememberEmail } from '../utils/storage'
+import {
+  clearRememberEmail,
+  getRememberEmail,
+  setRememberEmail,
+} from '../utils/storage'
 
 export const Route = createFileRoute('/auth')({
   component: Auth,
@@ -32,7 +36,7 @@ function Auth() {
     { email: string; password: string }
   >({
     mutationFn: (data) => useAuth(data.email, data.password),
-    onSuccess: (data) => {
+    onSuccess: (_data) => {
       navigate({
         to: '/dashboard',
       })
@@ -47,17 +51,14 @@ function Auth() {
     e.preventDefault()
 
     // tu monishnulia rom sheinaxos
-  if (rememberMe){
-    setRememberEmail(email);
-  } else{
-    clearRememberEmail();
-  }
+    if (rememberMe) {
+      setRememberEmail(email)
+    } else {
+      clearRememberEmail()
+    }
 
     mutation.mutate({ email, password })
   }
-
-
-  
 
   return (
     <div className="w-full h-screen overflow-hidden">
