@@ -1,6 +1,10 @@
 {
   "short_name": "Lawyer",
-  "name": "Lawyer Portfolio App",
+  "name": "Lawyer Website",
+  "start_url": "/lawyer/",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff",
   "icons": [
     {
       "src": "/lawyer/icons/icon-192.png",
@@ -12,9 +16,5 @@
       "type": "image/png",
       "sizes": "512x512"
     }
-  ],
-  "start_url": "/lawyer/",
-  "display": "standalone",
-  "theme_color": "#ffffff",
-  "background_color": "#ffffff"
+  ]
 }
