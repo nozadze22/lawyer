@@ -7,12 +7,12 @@ import { TanStackRouterVite } from '@tanstack/router-plugin/vite'
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  base: '/lawyer/',
   plugins: [
     TanStackRouterVite({ autoCodeSplitting: true }),
     viteReact(),
     tailwindcss(),
   ],
+  base: '/lawyer/',
   test: {
     globals: true,
     environment: 'jsdom',
