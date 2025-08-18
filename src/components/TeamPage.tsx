@@ -2,10 +2,7 @@ import { useQuery } from '@tanstack/react-query'
 import { getPartners } from '../api/getOurPartners'
 import PartnerCard from './PartnerCard'
 import HeaderMain from './header/HeaderMain'
-import type { Partner as ApiPartner } from '../api/getOurPartners'
 import ScrollButt from './scrollButt'
-
-type Partner = ApiPartner
 
 export function TeamPage() {
   const { data: partnersData } = useQuery({

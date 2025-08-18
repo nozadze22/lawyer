@@ -175,7 +175,7 @@ function RouteComponent() {
         visible={showModal}
         onConfirm={handleConfirm}
         onCancel={handleCancel}
-        qusestion="Do you want to add new quote?"
+        question="Do you want to add new quote?"
       />
     </div>
   )

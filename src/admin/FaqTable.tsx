@@ -10,7 +10,7 @@ type Props = {
   onDelete: (faq: FaqItem) => void
 }
 
-export default function FaqTable({ faqs, onEdit, onDelete }: Props) {
+export default function FaqTable({ faqs }: Props) {
   return (
     <table className="w-full border border-burgundy shadow-md rounded overflow-hidden">
       <thead className="bg-burgundy text-white">

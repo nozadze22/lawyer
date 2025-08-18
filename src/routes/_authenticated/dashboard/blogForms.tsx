@@ -32,7 +32,7 @@ function RouteComponent() {
       lawWays: string
     }
   >({
-    mutationFn: (data) => blogs(data),
+    mutationFn: (data) => blogs(),
     onError: (error) => {
       throw new Error('mutation function is filed while fetching blogs', error)
     },
@@ -291,7 +291,7 @@ function RouteComponent() {
         visible={showModal}
         onConfirm={handleConfirm}
         onCancel={handleCancel}
-        qusestion="Do you want to add new blog?"
+        question="Do you want to add new blog?"
       />
     </div>
   )

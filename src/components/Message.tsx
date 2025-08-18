@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { toast } from 'react-toastify'
 
 export default function Message() {
-  const [sent, setSent] = useState(false)
+  const [, setSent] = useState(false)
   const [formData, setFormData] = useState({
     name: '',
     email: '',

@@ -1,9 +1,10 @@
-import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query'
-import { createFileRoute, Link } from '@tanstack/react-router'
+import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
+import { Link, createFileRoute } from '@tanstack/react-router'
 import { useState } from 'react'
+import { ToastContainer, toast } from 'react-toastify'
 import getBlogs from '@/hooks/blogs/getBlogs'
-import { updateBlog, deleteBlog } from '@/hooks/blogs/blogs'
-import { toast, ToastContainer } from 'react-toastify'
+import { deleteBlog, updateBlog } from '@/hooks/blogs/blogs'
+
 import 'react-toastify/dist/ReactToastify.css'
 
 export const Route = createFileRoute('/_authenticated/dashboard/updateBlogs')({
@@ -209,7 +210,7 @@ function RouteComponent() {
   const [deleteId, setDeleteId] = useState<string | null>(null)
   const { data, isLoading, isError } = useQuery({
     queryKey: ['blogs', page],
-    queryFn: () => getBlogs(page),
+    queryFn: () => getBlogs({ page }),
   })
 
   const deleteMutation = useMutation({

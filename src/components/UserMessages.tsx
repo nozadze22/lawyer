@@ -101,7 +101,7 @@ function UserMessages() {
         visible={showModal}
         onConfirm={handleConfirm}
         onCancel={handleCancel}
-        qusestion="Do you want to send message"
+        question="Do you want to send message"
       />
     </>
   )
