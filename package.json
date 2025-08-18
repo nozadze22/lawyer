@@ -2,6 +2,7 @@
   "name": ".",
   "private": "true",
   "type": "module",
+  "homepage": "https://github.com/nozadze22/lawyer.git",
   "scripts": {
     "dev": "vite --port 3000",
     "start": "vite --port 3000",
@@ -10,7 +11,9 @@
     "test": "vitest run",
     "lint": "eslint",
     "format": "prettier",
-    "check": "prettier --write . && eslint --fix"
+    "check": "prettier --write . && eslint --fix",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
   },
   "dependencies": {
     "@cloudinary/react": "^1.14.3",
@@ -30,6 +33,7 @@
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "framer-motion": "^12.11.0",
+    "gh-pages": "^6.3.0",
     "icons": "^1.0.0",
     "leaflet": "^1.9.4",
     "leaflet-fullscreen": "^1.0.2",
@@ -40,7 +44,6 @@
     "react-hot-toast": "^2.5.2",
     "react-icons": "^5.5.0",
     "react-leaflet": "^5.0.0",
-    "react-quill": "^2.0.0",
     "react-toastify": "^11.0.5",
     "sonner": "^2.0.5",
     "swiper": "^11.2.6",
